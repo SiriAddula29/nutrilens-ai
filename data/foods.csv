@@ -1,0 +1,23 @@
+name,category,veg,kcal_100g,protein_100g,carb_100g,fat_100g,fiber_100g,price_100g_inr,max_g,unit,unit_g
+Wheat atta (roti),grain,1,340,12,71,1.7,11,5,200,roti (30 g atta),30
+Rice (raw),grain,1,345,6.8,78,0.5,0.4,6,150,cup cooked rice (35 g raw),35
+Oats,grain,1,389,13.5,66,7,10,12,60,bowl oats (40 g),40
+Toor dal (raw),pulse,1,335,22,57,1.7,15,14,80,bowl dal (30 g raw),30
+Moong dal (raw),pulse,1,347,24,59,1.2,16,12,80,bowl dal (30 g raw),30
+Kala chana (dry),pulse,1,360,21,61,5,12,9,80,katori (40 g dry),40
+Soya chunks (dry),pulse,1,345,52,33,0.5,13,13,50,handful (25 g dry),25
+Egg,animal,0,143,12.6,0.7,9.9,0,14,200,egg (50 g),50
+Chicken breast,animal,0,120,22.5,0,2.6,0,25,200,palm-size (100 g),100
+Paneer,dairy,1,265,18,1.2,20,0,40,100,cube portion (50 g),50
+Curd (dahi),dairy,1,60,3.1,3.4,4,0,7,300,katori (100 g),100
+Milk (toned),dairy,1,58,3.1,4.8,3,0,5.5,400,glass (200 ml),200
+Peanuts,nuts,1,567,25.8,16,49,8.5,13,40,handful (30 g),30
+Banana,fruit,1,89,1.1,23,0.3,2.6,5,240,banana (120 g),120
+Potato,veg,1,77,2,17,0.1,2.2,3,200,medium potato (100 g),100
+Onion,veg,1,40,1.1,9,0.1,1.7,3,100,onion (100 g),100
+Tomato,veg,1,18,0.9,3.9,0.2,1.2,4,150,tomato (75 g),75
+Spinach (palak),veg,1,23,2.9,3.6,0.4,2.2,4,150,bunch portion (100 g),100
+Seasonal veg (cabbage/cauliflower),veg,1,25,1.8,5,0.1,2.5,4,300,katori (100 g),100
+Cooking oil,fat,1,884,0,0,100,0,17,20,teaspoon (5 g),5
+Sugar,treat,1,387,0,100,0,0,5,20,teaspoon (5 g),5
+Biscuits (Marie),treat,1,450,7,76,12,2,15,32,biscuit (8 g),8
